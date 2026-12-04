@@ -22,10 +22,9 @@ function creditLine(c) {
 }
 
 const DESTINATIONS = {
-  'nech-sar-national-park': ['nechsar-1', 'nechsar-2', 'nechsar-3', 'nechsar-kudu'],
-  'lake-chamo': ['chamo-1', 'chamo-pelicans', 'chamo-hippo', 'chamo-3', 'chamo-5'],
+  'nech-sar-national-park': ['nechsar-3', 'nechsar-1', 'nechsar-2', 'nechsar-kudu'],
+  'lake-chamo': ['chamo-pelicans', 'chamo-hippo', 'chamo-3', 'chamo-1', 'chamo-5'],
   'lake-abaya': ['abaya-1', 'abaya-sunrise', 'abaya-2', 'abaya-shore'],
-  'forty-springs': ['springs-pool'],
   'dorze-village': ['dorze-hut-5', 'dorze-huts', 'dorze-spinning', 'dorze-land-1', 'dorze-inside'],
   'crocodile-market': ['croc-1', 'croc-2', 'chamo-hippo-2'],
   'arba-minch-viewpoints': ['chamo-panorama', 'city-hillside', 'city-view'],
@@ -35,8 +34,8 @@ const CULTURE = {
   'coffee-ceremony': 'coffee-1', festivals: 'meskel-1', crafts: 'city-rural',
 };
 const EXPERIENCES = {
-  'wildlife-safari': 'nechsar-3', 'boat-tours': 'chamo-5', 'cultural-tourism': 'dorze-hut-4', 'mountain-nature': 'dorze-land-3',
-  photography: 'chamo-3', 'food-experiences': 'coffee-2', 'community-tourism': 'city-street', birdwatching: 'chamo-pelicans-2',
+  'wildlife-safari': 'nechsar-3', 'boat-tours': 'chamo-3', 'cultural-tourism': 'dorze-hut-4', 'mountain-nature': 'dorze-land-3',
+  photography: 'abaya-1', 'food-experiences': 'coffee-2', 'community-tourism': 'city-street', birdwatching: 'chamo-pelicans-2',
 };
 const EVENTS = { 'Meskel (Finding of the True Cross)': 'meskel-2' };
 // [key, caption, category, shape]
@@ -44,7 +43,8 @@ const GALLERY = [
   ['chamo-panorama', 'Lake Chamo from above Arba Minch', 'Lakes & landscapes', 'wide'],
   ['hero-abaya', 'Lake Abaya seen from Arba Minch', 'Lakes & landscapes', 'square'],
   ['abaya-sunrise', 'Sunrise over Lake Abaya', 'Lakes & landscapes', 'square'],
-  ['nechsar-1', 'The plains of Nech Sar National Park', 'Wildlife', 'wide'],
+  ['nechsar-1', "Grant's gazelle in Nech Sar National Park", 'Wildlife', 'square'],
+  ['nechsar-3', 'Zebras on the Nech Sar plains', 'Wildlife', 'wide'],
   ['nechsar-kudu', 'Greater kudu in Nech Sar National Park', 'Wildlife', 'tall'],
   ['chamo-hippo-2', 'Hippopotamus in Lake Chamo', 'Wildlife', 'square'],
   ['croc-2', 'Nile crocodile on the shore of Lake Chamo', 'Wildlife', 'wide'],
