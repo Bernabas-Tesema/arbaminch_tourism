@@ -1,0 +1,14 @@
+{
+  "name": "arba-minch-tourism",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official tourism website and content management system for the Arba Minch City Culture and Tourism Office",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test test/*.test.js",
+    "apply-photos": "node server/photos.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
