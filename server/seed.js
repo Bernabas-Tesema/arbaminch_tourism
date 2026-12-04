@@ -182,7 +182,7 @@ function seed(store) {
     lead: t('Discover the breathtaking beauty of Arba Minch — a destination of magnificent lakes, wildlife, ancient traditions, and unforgettable experiences.', 'የአርባ ምንጭን አስደናቂ ውበት ያግኙ — ድንቅ ሐይቆች፣ የዱር እንስሳት፣ ጥንታዊ ባህሎችና የማይረሱ ተሞክሮዎች መዳረሻ።'),
     ctaPrimary: t('Explore Destinations', 'መዳረሻዎችን ያስሱ'),
     ctaSecondary: t('Discover Our Culture', 'ባህላችንን ያግኙ'),
-    heroImage: '', heroCredit: '',
+    heroImage: '/uploads/wm-dorze-hut-5.jpg', heroCredit: 'Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons',
     introTitle: t('Forty springs. Two lakes. One unforgettable place.', 'አርባ ምንጮች። ሁለት ሐይቆች። አንድ የማይረሳ ቦታ።'),
     introText: t('Set on green ridges above the Great Rift Valley, Arba Minch looks out over Lake Abaya and Lake Chamo, the savannah of Nech Sar and the Gamo highlands beyond. Come for the wildlife and the water — stay for the warmth of the people.'),
   });

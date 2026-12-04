@@ -1,0 +1,1743 @@
+{
+ "collections": {
+  "destinations": [
+   {
+    "id": "LxRNVnxrjtgy",
+    "createdAt": "2026-12-04T21:00:47.725Z",
+    "updatedAt": "2026-12-04T21:00:47.747Z",
+    "slug": "nech-sar-national-park",
+    "order": 1,
+    "category": "wildlife",
+    "scene": "savannah",
+    "name": {
+     "en": "Nech Sar National Park",
+     "am": "ነጭ ሳር ብሔራዊ ፓርክ"
+    },
+    "tagline": {
+     "en": "Golden plains between two lakes",
+     "am": "በሁለት ሐይቆች መካከል ያለ ወርቃማ ሜዳ"
+    },
+    "summary": {
+     "en": "Rolling savannah, groundwater forest and the \"Bridge of God\" isthmus, home to zebra, gazelle and hundreds of bird species.",
+     "am": ""
+    },
+    "story": {
+     "en": "Nech Sar — \"white grass\" in Amharic — takes its name from the pale grasslands that glow in the late afternoon light. The park stretches across the land between Lake Abaya and Lake Chamo, joined in the middle by a narrow ridge locals call Egziabher Dildiy, the Bridge of God.\n\nDrive out across the plains and you may meet Burchell's zebra, Grant's gazelle, greater kudu and the tiny Guenther's dik-dik. The park is also known for the endangered Swayne's hartebeest, an antelope found only in Ethiopia. Along the shores and in the forest, birdwatchers find kingfishers, fish eagles, hornbills and pelicans.\n\nThe park is best explored with an official scout and a 4×4 vehicle. Tracks can close after heavy rain.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Savannah game drives",
+      "Birdwatching on the lakeshores",
+      "The Bridge of God viewpoint",
+      "Wildlife photography",
+      "Groundwater forest walks"
+     ],
+     "am": [
+      "የዱር እንስሳት ጉብኝት",
+      "የወፎች ምልከታ",
+      "የእግዚአብሔር ድልድይ መመልከቻ",
+      "የዱር እንስሳት ፎቶግራፍ",
+      "የደን ጉዞ"
+     ]
+    },
+    "location": {
+     "en": "East of Arba Minch city, between Lake Abaya and Lake Chamo",
+     "am": "ከአርባ ምንጭ ከተማ በስተምሥራቅ"
+    },
+    "isExcursion": false,
+    "distance": "Park entrance near the city",
+    "openingHours": "Daylight hours — confirm at park headquarters",
+    "fees": "Entrance and scout fees apply — confirm current rates with the park office",
+    "visitorInfo": {
+     "en": "Hire an official park scout at the entrance. A high-clearance 4×4 is strongly recommended. Bring water, sun protection and binoculars. Do not leave your vehicle near wildlife without your scout's guidance.",
+     "am": ""
+    },
+    "lat": 5.93,
+    "lng": 37.65,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-nechsar-3.jpg",
+    "photoCredit": "Photo: Petr Meissner from Czech Republic · CC BY 2.0 · Wikimedia Commons",
+    "photos": [
+     "/uploads/wm-nechsar-1.jpg",
+     "/uploads/wm-nechsar-2.jpg"
+    ]
+   },
+   {
+    "id": "FWA7GbFu8SnW",
+    "createdAt": "2026-12-04T21:00:47.728Z",
+    "updatedAt": "2026-12-04T21:00:47.749Z",
+    "slug": "lake-chamo",
+    "order": 2,
+    "category": "lakes",
+    "scene": "lake",
+    "name": {
+     "en": "Lake Chamo",
+     "am": "ጫሞ ሐይቅ"
+    },
+    "tagline": {
+     "en": "Crocodiles, hippos and silver water",
+     "am": "አዞዎች፣ ጉማሬዎችና ብሩህ ውሃ"
+    },
+    "summary": {
+     "en": "A wide rift-valley lake famous for its giant Nile crocodiles, hippo pods, pelicans and traditional fishing boats.",
+     "am": ""
+    },
+    "story": {
+     "en": "South of the Bridge of God lies Lake Chamo, its waters clear and blue-green against the mountains beyond. A boat trip here is one of southern Ethiopia's great wildlife encounters: hippos surface beside the boat, pelicans and cormorants crowd the shallows, and along the sandbanks lie some of the largest Nile crocodiles in Africa.\n\nThe lake is also a working landscape. Fishers bring in Nile perch and tilapia, and you can watch the catch arrive at the shore in the morning.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Boat excursions",
+      "Nile crocodiles and hippos",
+      "Pelicans, herons and fish eagles",
+      "Morning fishing traditions",
+      "Mountain-backed lake scenery"
+     ],
+     "am": [
+      "የጀልባ ጉዞ",
+      "አዞዎችና ጉማሬዎች",
+      "የወፎች ምልከታ",
+      "የዓሣ ማጥመድ ባህል",
+      "የሐይቅ ገጽታ"
+     ]
+    },
+    "location": {
+     "en": "South-east of Arba Minch, inside Nech Sar National Park",
+     "am": "በነጭ ሳር ብሔራዊ ፓርክ ውስጥ"
+    },
+    "isExcursion": false,
+    "distance": "Boat landing reached by road from the city",
+    "openingHours": "Boat trips in daylight — mornings are calmest",
+    "fees": "Boat hire and park fees — confirm current rates locally",
+    "visitorInfo": {
+     "en": "Book boats through licensed operators and always wear the life jacket provided. Never swim in the lake and keep hands inside the boat near crocodiles.",
+     "am": ""
+    },
+    "lat": 5.85,
+    "lng": 37.56,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-chamo-pelicans.jpg",
+    "photoCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+    "photos": [
+     "/uploads/wm-chamo-hippo.jpg",
+     "/uploads/wm-chamo-3.jpg",
+     "/uploads/wm-chamo-1.jpg",
+     "/uploads/wm-chamo-5.jpg"
+    ]
+   },
+   {
+    "id": "-OdEm-bK388C",
+    "createdAt": "2026-12-04T21:00:47.728Z",
+    "updatedAt": "2026-12-04T21:00:47.751Z",
+    "slug": "lake-abaya",
+    "order": 3,
+    "category": "lakes",
+    "scene": "lakeSunset",
+    "name": {
+     "en": "Lake Abaya",
+     "am": "አባያ ሐይቅ"
+    },
+    "tagline": {
+     "en": "The great copper-coloured lake",
+     "am": "ታላቁ የመዳብ ቀለም ሐይቅ"
+    },
+    "summary": {
+     "en": "The largest lake of the Ethiopian Rift Valley, its reddish waters turning to fire at sunset, with island and shoreline communities.",
+     "am": ""
+    },
+    "story": {
+     "en": "Lake Abaya is the largest lake in Ethiopia's Rift Valley. Fine sediment gives its water a distinctive reddish-brown colour — and at sunset the whole lake can turn copper and gold.\n\nIts shores are lined with farms, fishing villages and small landing places where reed and wooden boats come and go. Several islands rise from the lake, home to communities with their own long histories.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Sunset photography",
+      "Panoramic lake views",
+      "Shoreline villages",
+      "Fishing activities",
+      "Rift Valley landscapes"
+     ],
+     "am": [
+      "የፀሐይ መጥለቅ ፎቶግራፍ",
+      "የሐይቅ እይታ",
+      "የዳርቻ መንደሮች",
+      "የዓሣ ማጥመድ",
+      "የስምጥ ሸለቆ ገጽታ"
+     ]
+    },
+    "location": {
+     "en": "North and east of Arba Minch city",
+     "am": "ከአርባ ምንጭ በስተሰሜንና ምሥራቅ"
+    },
+    "isExcursion": false,
+    "distance": "Northern shore close to the city",
+    "openingHours": "Best visited late afternoon",
+    "fees": "No general entrance fee for viewpoints; park fees apply inside Nech Sar",
+    "visitorInfo": {
+     "en": "Ask the Tourism Office or a licensed guide before visiting island communities, and always ask permission before photographing people.",
+     "am": ""
+    },
+    "lat": 6.3,
+    "lng": 37.85,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-abaya-1.jpg",
+    "photoCredit": "Photo: Rod Waddington from Kergunyah, Australia · CC BY-SA 2.0 · Wikimedia Commons",
+    "photos": [
+     "/uploads/wm-abaya-2.jpg",
+     "/uploads/wm-abaya-shore.jpg"
+    ]
+   },
+   {
+    "id": "X5IJOq7oark8",
+    "createdAt": "2026-12-04T21:00:47.728Z",
+    "updatedAt": "2026-12-04T21:00:47.728Z",
+    "slug": "forty-springs",
+    "order": 4,
+    "category": "nature",
+    "scene": "springs",
+    "name": {
+     "en": "Forty Springs",
+     "am": "አርባ ምንጮች"
+    },
+    "tagline": {
+     "en": "The springs that named a city",
+     "am": "ለከተማዋ ስም የሰጡ ምንጮች"
+    },
+    "summary": {
+     "en": "Freshwater springs bubbling up through shaded groundwater forest — the \"forty springs\" that gave Arba Minch its name.",
+     "am": ""
+    },
+    "story": {
+     "en": "Arba Minch means \"forty springs\" in Amharic. At the foot of the escarpment below the city, clear water rises from dozens of springs into a cool, green groundwater forest of tall fig trees and lianas.\n\nIt is a place for slow walks: the sound of running water, troops of monkeys in the canopy, butterflies in the light gaps and birdsong all around. The springs also supply water to the city — a reminder of how closely Arba Minch is tied to its landscape.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Natural freshwater springs",
+      "Shaded forest walks",
+      "Monkeys and forest birds",
+      "Photography in green light",
+      "The origin of the city's name"
+     ],
+     "am": [
+      "የተፈጥሮ ምንጮች",
+      "የደን የእግር ጉዞ",
+      "ጦጣዎችና የደን ወፎች",
+      "ፎቶግራፍ",
+      "የከተማዋ ስም መነሻ"
+     ]
+    },
+    "location": {
+     "en": "Below the escarpment, near the Nech Sar park headquarters",
+     "am": "ከከተማዋ በታች፣ በፓርኩ ዋና መሥሪያ ቤት አቅራቢያ"
+    },
+    "isExcursion": false,
+    "distance": "A short drive from the city centre",
+    "openingHours": "Daylight hours",
+    "fees": "Confirm locally",
+    "visitorInfo": {
+     "en": "Wear shoes with good grip — paths can be wet. Please do not wash, swim or leave litter in the springs: they supply the city's drinking water.",
+     "am": ""
+    },
+    "lat": 6.02,
+    "lng": 37.57,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "XlDyUHUv3p0k",
+    "createdAt": "2026-12-04T21:00:47.728Z",
+    "updatedAt": "2026-12-04T21:00:47.754Z",
+    "slug": "dorze-village",
+    "order": 5,
+    "category": "culture",
+    "scene": "village",
+    "name": {
+     "en": "Dorze Village",
+     "am": "የዶርዜ መንደር"
+    },
+    "tagline": {
+     "en": "Highland weavers and beehive houses",
+     "am": "የደጋ ሸማኔዎችና የቀፎ ቅርጽ ቤቶች"
+    },
+    "summary": {
+     "en": "An excursion into the cool Gamo highlands to meet Dorze families, famous for towering bamboo houses and fine cotton weaving.",
+     "am": ""
+    },
+    "story": {
+     "en": "High in the Gamo mountains above Arba Minch, the Dorze people build some of the most remarkable homes in Africa: tall, beehive-shaped houses woven from bamboo and roofed with enset leaves, with a front porch shaped like an elephant's face. When termites eat the base, a house can be lifted and moved — so some grow shorter over the years.\n\nThe Dorze are celebrated weavers. Watch cotton spun by hand and woven into bright shamma and gabi cloth on wooden looms, taste kocho bread made from enset, and share a cup of local coffee while looking out over the lakes far below.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Beehive-shaped bamboo houses",
+      "Hand-spinning and cotton weaving",
+      "Enset and kocho bread preparation",
+      "Highland market days",
+      "Views over the lakes"
+     ],
+     "am": [
+      "የቀፎ ቅርጽ የቀርከሃ ቤቶች",
+      "ሽመና",
+      "የእንሰትና የቆጮ ዝግጅት",
+      "የገበያ ቀናት",
+      "የሐይቆች እይታ"
+     ]
+    },
+    "location": {
+     "en": "Gamo highlands, north of Arba Minch (excursion)",
+     "am": "የጋሞ ደጋማ አካባቢ — ከከተማ ውጭ ጉዞ"
+    },
+    "isExcursion": true,
+    "distance": "Excursion of roughly 30 km by mountain road — about 1 hour each way",
+    "openingHours": "Community visits by arrangement",
+    "fees": "Community visit fee — arrange with a local guide",
+    "visitorInfo": {
+     "en": "Dorze is an excursion outside Arba Minch city, not a site within it. Go with a licensed local guide, dress warmly — the highlands are much cooler than the lakeshore — and ask before taking photos of people or homes.",
+     "am": ""
+    },
+    "lat": 6.18,
+    "lng": 37.57,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-dorze-hut-5.jpg",
+    "photoCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+    "photos": [
+     "/uploads/wm-dorze-huts.jpg",
+     "/uploads/wm-dorze-spinning.jpg",
+     "/uploads/wm-dorze-land-1.jpg"
+    ]
+   },
+   {
+    "id": "r3TSJpzG56wT",
+    "createdAt": "2026-12-04T21:00:47.728Z",
+    "updatedAt": "2026-12-04T21:00:47.755Z",
+    "slug": "crocodile-market",
+    "order": 6,
+    "category": "wildlife",
+    "scene": "crocodile",
+    "name": {
+     "en": "Crocodile Market",
+     "am": "የአዞ ገበያ"
+    },
+    "tagline": {
+     "en": "Where the giants of Lake Chamo gather",
+     "am": "የጫሞ ግዙፍ አዞዎች የሚሰበሰቡበት"
+    },
+    "summary": {
+     "en": "A shoreline on Lake Chamo where dozens of huge Nile crocodiles bask in the sun — reached only by boat.",
+     "am": ""
+    },
+    "story": {
+     "en": "The \"market\" sells nothing: the name describes the crowd. On a stretch of Lake Chamo's shore, large numbers of Nile crocodiles haul out to bask, mouths open, some of them among the biggest in Africa.\n\nThe boat ride there passes hippo pods and wading birds, and on the way you may see fishers checking their nets.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Close views of basking crocodiles",
+      "Boat-based wildlife watching",
+      "Hippos and waterbirds on the way",
+      "Local fishing activities"
+     ],
+     "am": [
+      "የአዞዎች እይታ",
+      "በጀልባ የዱር እንስሳት ምልከታ",
+      "ጉማሬዎችና ወፎች",
+      "የዓሣ ማጥመድ"
+     ]
+    },
+    "location": {
+     "en": "Northern shore of Lake Chamo, by boat",
+     "am": "በጫሞ ሐይቅ ሰሜናዊ ዳርቻ — በጀልባ"
+    },
+    "isExcursion": false,
+    "distance": "Boat trip from the Lake Chamo landing",
+    "openingHours": "Daylight; mornings recommended",
+    "fees": "Included in boat hire — confirm with operator",
+    "visitorInfo": {
+     "en": "Viewing is from the boat only. Follow your boat captain's instructions and keep a safe distance from the animals.",
+     "am": ""
+    },
+    "lat": 5.92,
+    "lng": 37.58,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-chamo-hippo-2.jpg",
+    "photoCredit": "Photo: Unknown · CC BY-SA 4.0 · Wikimedia Commons"
+   },
+   {
+    "id": "CpmWSFPzxpBZ",
+    "createdAt": "2026-12-04T21:00:47.729Z",
+    "updatedAt": "2026-12-04T21:00:47.757Z",
+    "slug": "arba-minch-viewpoints",
+    "order": 7,
+    "category": "viewpoints",
+    "scene": "viewpoint",
+    "name": {
+     "en": "Arba Minch Viewpoints",
+     "am": "የአርባ ምንጭ የመመልከቻ ስፍራዎች"
+    },
+    "tagline": {
+     "en": "Two lakes, one horizon",
+     "am": "ሁለት ሐይቆች፣ አንድ አድማስ"
+    },
+    "summary": {
+     "en": "Ridge-top terraces above the city with sweeping views over Lake Abaya, Lake Chamo and the forests of Nech Sar.",
+     "am": ""
+    },
+    "story": {
+     "en": "Arba Minch sits on a series of ridges, and from the upper town the land falls away to reveal both lakes at once: the copper of Abaya to the north, the blue of Chamo to the south, and the green forest of Nech Sar between them.\n\nCome at sunrise for mist over the water, or at sunset when the sky and lakes turn gold.",
+     "am": ""
+    },
+    "highlights": {
+     "en": [
+      "Panoramic views of both lakes",
+      "Sunrise and sunset scenery",
+      "Photography opportunities",
+      "Green forest landscapes"
+     ],
+     "am": [
+      "የሁለቱ ሐይቆች እይታ",
+      "የፀሐይ መውጫና መጥለቂያ",
+      "ፎቶግራፍ",
+      "አረንጓዴ ገጽታ"
+     ]
+    },
+    "location": {
+     "en": "Upper town (Shecha area) and ridge-top lodges",
+     "am": "የላይኛው ከተማ (ሴቻ አካባቢ)"
+    },
+    "isExcursion": false,
+    "distance": "Within the city",
+    "openingHours": "Any time — best at sunrise and sunset",
+    "fees": "Free at public viewpoints",
+    "visitorInfo": {
+     "en": "Several hotels and lodges on the ridge have terraces open to visitors. Bring a jacket for early mornings.",
+     "am": ""
+    },
+    "lat": 6.03,
+    "lng": 37.55,
+    "coordsVerified": false,
+    "featured": true,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-chamo-panorama.jpg",
+    "photoCredit": "Photo: Bernard Gagnon · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  ],
+  "culture": [
+   {
+    "id": "5ImYxRFRfy6L",
+    "createdAt": "2026-12-04T21:00:47.729Z",
+    "updatedAt": "2026-12-04T21:00:47.729Z",
+    "slug": "gamo-heritage",
+    "kicker": {
+     "en": "Gamo heritage",
+     "am": "የጋሞ ቅርስ"
+    },
+    "title": {
+     "en": "The Gamo People",
+     "am": "የጋሞ ሕዝብ"
+    },
+    "scene": "mountains",
+    "summary": {
+     "en": "The Gamo highlands rise steeply above Arba Minch. For generations, Gamo communities have governed themselves through open-air assemblies held at traditional meeting places, where elders and community members gather to debate, resolve disputes and make decisions together.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 1,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "1VeBf6J0PETE",
+    "createdAt": "2026-12-04T21:00:47.729Z",
+    "updatedAt": "2026-12-04T21:00:47.758Z",
+    "slug": "dorze-life",
+    "kicker": {
+     "en": "Living tradition",
+     "am": "ሕያው ባህል"
+    },
+    "title": {
+     "en": "Dorze Daily Life",
+     "am": "የዶርዜ የዕለት ኑሮ"
+    },
+    "scene": "village",
+    "summary": {
+     "en": "A Dorze homestead is a small world: the towering bamboo house, the enset garden that feeds the family, the loom under the eaves. Visitors are welcomed to see how the household works — and to taste the results.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 2,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-dorze-hut-3.jpg",
+    "photoCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons"
+   },
+   {
+    "id": "px5yPda8jubz",
+    "createdAt": "2026-12-04T21:00:47.730Z",
+    "updatedAt": "2026-12-04T21:00:47.730Z",
+    "slug": "weaving",
+    "kicker": {
+     "en": "Craft",
+     "am": "ዕደ ጥበብ"
+    },
+    "title": {
+     "en": "Woven by Hand",
+     "am": "በእጅ የተሸመነ"
+    },
+    "scene": "weaving",
+    "summary": {
+     "en": "Dorze weavers are known across Ethiopia. Cotton is spun by hand, then woven on wooden pit looms into shamma and gabi cloth with bright bordered patterns — a skill passed from parents to children.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 3,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "90OAaeVE1xk9",
+    "createdAt": "2026-12-04T21:00:47.730Z",
+    "updatedAt": "2026-12-04T21:00:47.759Z",
+    "slug": "houses",
+    "kicker": {
+     "en": "Architecture",
+     "am": "ኪነ ሕንፃ"
+    },
+    "title": {
+     "en": "Houses of Bamboo",
+     "am": "የቀርከሃ ቤቶች"
+    },
+    "scene": "village",
+    "summary": {
+     "en": "Tall, rounded and woven entirely from bamboo and enset leaves, Dorze houses can stand many metres high. A projecting porch, said to resemble an elephant's face, shelters the entrance.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 4,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-dorze-house.jpg",
+    "photoCredit": "Photo: Dagim Leykun · CC BY-SA 4.0 · Wikimedia Commons"
+   },
+   {
+    "id": "GtMZulhu0HzA",
+    "createdAt": "2026-12-04T21:00:47.730Z",
+    "updatedAt": "2026-12-04T21:00:47.730Z",
+    "slug": "coffee-ceremony",
+    "kicker": {
+     "en": "Hospitality",
+     "am": "እንግዳ ተቀባይነት"
+    },
+    "title": {
+     "en": "The Coffee Ceremony",
+     "am": "የቡና ሥነ ሥርዓት"
+    },
+    "scene": "coffee",
+    "summary": {
+     "en": "Green beans roasted over charcoal, the smoke wafted towards guests, coffee poured from a clay jebena in three rounds — the coffee ceremony is an invitation to slow down and talk.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 5,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "fUT4bigl9hg2",
+    "createdAt": "2026-12-04T21:00:47.730Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "food",
+    "kicker": {
+     "en": "Taste",
+     "am": "ጣዕም"
+    },
+    "title": {
+     "en": "Kocho, Fish & Highland Flavours",
+     "am": "ቆጮ፣ ዓሣና የደጋ ጣዕም"
+    },
+    "scene": "food",
+    "summary": {
+     "en": "Highland kitchens are built around enset — the \"false banana\" — fermented into kocho bread. Down by the lakes, fresh fish from Chamo and Abaya is grilled or served as a hearty soup.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 6,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "Yg4a8QRTVgZJ",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "music-dance",
+    "kicker": {
+     "en": "Music & dance",
+     "am": "ሙዚቃና ጭፈራ"
+    },
+    "title": {
+     "en": "Rhythms of the South",
+     "am": "የደቡብ ዜማዎች"
+    },
+    "scene": "dance",
+    "summary": {
+     "en": "Drums, lyres and call-and-response songs accompany weddings, harvests and holidays. Ask about evening cultural performances in town during your stay.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 7,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "Wz3Ve_VWfxZ1",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "festivals",
+    "kicker": {
+     "en": "Celebration",
+     "am": "በዓል"
+    },
+    "title": {
+     "en": "Festivals & Gatherings",
+     "am": "በዓላትና ስብሰባዎች"
+    },
+    "scene": "festival",
+    "summary": {
+     "en": "Meskel in September is one of the most important celebrations in the Gamo highlands, when families return home, bonfires are lit and communities gather to dance and feast.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 8,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "cMhfohf4Rava",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "crafts",
+    "kicker": {
+     "en": "Indigenous knowledge",
+     "am": "ሀገር በቀል ዕውቀት"
+    },
+    "title": {
+     "en": "Knowledge of the Land",
+     "am": "የምድሩ ዕውቀት"
+    },
+    "scene": "craft",
+    "summary": {
+     "en": "Terraced highland farms, enset cultivation, bamboo building and the protection of sacred forests reflect deep local knowledge of how to live well in a mountain landscape.",
+     "am": ""
+    },
+    "body": {
+     "en": "",
+     "am": ""
+    },
+    "order": 9,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "experiences": [
+   {
+    "id": "lswLXoco-mw7",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.760Z",
+    "slug": "wildlife-safari",
+    "title": {
+     "en": "Wildlife Safari",
+     "am": "የዱር እንስሳት ሳፋሪ"
+    },
+    "summary": {
+     "en": "Game drives across the Nech Sar plains in search of zebra, gazelle, kudu and the rare Swayne's hartebeest.",
+     "am": ""
+    },
+    "where": {
+     "en": "Nech Sar National Park",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "Early morning and late afternoon",
+     "am": ""
+    },
+    "scene": "savannah",
+    "order": 1,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-nechsar-3.jpg",
+    "photoCredit": "Photo: Petr Meissner from Czech Republic · CC BY 2.0 · Wikimedia Commons"
+   },
+   {
+    "id": "QzDdoEgN7Oou",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.760Z",
+    "slug": "boat-tours",
+    "title": {
+     "en": "Boat Tours",
+     "am": "የጀልባ ጉብኝት"
+    },
+    "summary": {
+     "en": "Glide across Lake Chamo past hippo pods to the famous Crocodile Market.",
+     "am": ""
+    },
+    "where": {
+     "en": "Lake Chamo",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "Mornings, when the lake is calm",
+     "am": ""
+    },
+    "scene": "boat",
+    "order": 2,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-chamo-3.jpg",
+    "photoCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons"
+   },
+   {
+    "id": "XC_rbb8ntkq7",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.761Z",
+    "slug": "cultural-tourism",
+    "title": {
+     "en": "Cultural Tourism",
+     "am": "የባህል ቱሪዝም"
+    },
+    "summary": {
+     "en": "Spend a day with Dorze families — weaving, cooking and coffee in the highlands.",
+     "am": ""
+    },
+    "where": {
+     "en": "Dorze, Gamo highlands (excursion)",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "All year; market days are lively",
+     "am": ""
+    },
+    "scene": "village",
+    "order": 3,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-dorze-hut-4.jpg",
+    "photoCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons"
+   },
+   {
+    "id": "W1oIr6eiOzbb",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "mountain-nature",
+    "title": {
+     "en": "Mountain & Nature",
+     "am": "ተራራና ተፈጥሮ"
+    },
+    "summary": {
+     "en": "Hike forest trails, highland terraces and escarpment paths with views to both lakes.",
+     "am": ""
+    },
+    "where": {
+     "en": "Gamo highlands and Forty Springs forest",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "Drier months",
+     "am": ""
+    },
+    "scene": "mountains",
+    "order": 4,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "ZnmqJMXCJdgO",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.761Z",
+    "slug": "photography",
+    "title": {
+     "en": "Photography Tourism",
+     "am": "የፎቶግራፍ ቱሪዝም"
+    },
+    "summary": {
+     "en": "Golden-hour light over two lakes, wildlife portraits and vivid highland culture.",
+     "am": ""
+    },
+    "where": {
+     "en": "Viewpoints, lakes and highlands",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "Sunrise and sunset",
+     "am": ""
+    },
+    "scene": "viewpoint",
+    "order": 5,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed",
+    "image": "/uploads/wm-abaya-1.jpg",
+    "photoCredit": "Photo: Rod Waddington from Kergunyah, Australia · CC BY-SA 2.0 · Wikimedia Commons"
+   },
+   {
+    "id": "KdVjfx21o5X1",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "food-experiences",
+    "title": {
+     "en": "Traditional Food",
+     "am": "ባህላዊ ምግብ"
+    },
+    "summary": {
+     "en": "Taste kocho, fresh lake fish and coffee prepared the traditional way.",
+     "am": ""
+    },
+    "where": {
+     "en": "City restaurants and highland homes",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "Any day",
+     "am": ""
+    },
+    "scene": "food",
+    "order": 6,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "JTS651utF0Bi",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "community-tourism",
+    "title": {
+     "en": "Community-Based Tourism",
+     "am": "ማኅበረሰብ ተኮር ቱሪዝም"
+    },
+    "summary": {
+     "en": "Travel with local guides so that your visit directly supports the communities you meet.",
+     "am": ""
+    },
+    "where": {
+     "en": "Across the Arba Minch area",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "All year",
+     "am": ""
+    },
+    "scene": "lake",
+    "order": 7,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "CLDdhBV15a-z",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "slug": "birdwatching",
+    "title": {
+     "en": "Birdwatching",
+     "am": "የወፎች ምልከታ"
+    },
+    "summary": {
+     "en": "Kingfishers, fish eagles, pelicans and hornbills on the lakeshores and in the groundwater forest.",
+     "am": ""
+    },
+    "where": {
+     "en": "Lakeshores, Nech Sar and Forty Springs",
+     "am": ""
+    },
+    "bestTime": {
+     "en": "All year; many migrants arrive in the northern winter",
+     "am": ""
+    },
+    "scene": "birds",
+    "order": 8,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "events": [
+   {
+    "id": "QhDDjau74cJP",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "title": {
+     "en": "Timket (Epiphany)",
+     "am": "ጥምቀት"
+    },
+    "type": "Religious festival",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-20",
+    "dateNote": {
+     "en": "Follows the Ethiopian calendar — confirm local programme closer to the date",
+     "am": ""
+    },
+    "location": {
+     "en": "Arba Minch city",
+     "am": ""
+    },
+    "summary": {
+     "en": "Colourful processions carry the tabots (replicas of the Ark of the Covenant) to water, accompanied by singing, drumming and celebration through the streets.",
+     "am": ""
+    },
+    "scene": "festival",
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "SQ73O0Ozd5xB",
+    "createdAt": "2026-12-04T21:00:47.731Z",
+    "updatedAt": "2026-12-04T21:00:47.731Z",
+    "title": {
+     "en": "Meskel (Finding of the True Cross)",
+     "am": "መስቀል"
+    },
+    "type": "Cultural celebration",
+    "startDate": "2027-09-27",
+    "endDate": "2027-09-28",
+    "dateNote": {
+     "en": "Eve celebrations (Demera) on the first day — exact date follows the Ethiopian calendar; to be confirmed by the office",
+     "am": ""
+    },
+    "location": {
+     "en": "Arba Minch and the Gamo highlands",
+     "am": ""
+    },
+    "summary": {
+     "en": "One of the biggest celebrations of the year in Gamo communities: bonfires, homecomings, dancing and feasting across the city and highlands.",
+     "am": ""
+    },
+    "scene": "festival",
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "gVLMZLhyYIb3",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "title": {
+     "en": "World Tourism Day celebration",
+     "am": ""
+    },
+    "type": "Tourism exhibition",
+    "startDate": "2027-09-27",
+    "endDate": "",
+    "dateNote": {
+     "en": "Programme to be announced by the office",
+     "am": ""
+    },
+    "location": {
+     "en": "Arba Minch",
+     "am": ""
+    },
+    "summary": {
+     "en": "Draft event — the office can complete details and publish when the programme is confirmed.",
+     "am": ""
+    },
+    "scene": "city",
+    "status": "draft",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "listings": [
+   {
+    "id": "1Tj0UEiG9YkY",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "name": "Paradise Lodge",
+    "type": "Lodge & resort",
+    "description": {
+     "en": "Draft from public travel sources. The office must confirm the business, its licence, address, contacts and services before publishing.",
+     "am": ""
+    },
+    "address": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "services": [],
+    "lat": null,
+    "lng": null,
+    "status": "draft",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "K0_2U4jq9KVX",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "name": "Haile Resort Arba Minch",
+    "type": "Lodge & resort",
+    "description": {
+     "en": "Draft from public travel sources. The office must confirm the business, its licence, address, contacts and services before publishing.",
+     "am": ""
+    },
+    "address": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "services": [],
+    "lat": null,
+    "lng": null,
+    "status": "draft",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "6lP-pPIPiKxc",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "name": "Swayne's Hotel",
+    "type": "Hotel",
+    "description": {
+     "en": "Draft from public travel sources. The office must confirm the business, its licence, address, contacts and services before publishing.",
+     "am": ""
+    },
+    "address": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "services": [],
+    "lat": null,
+    "lng": null,
+    "status": "draft",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "5GPVLiW50l7h",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "name": "Dorze Lodge",
+    "type": "Lodge & resort",
+    "description": {
+     "en": "Draft from public travel sources. The office must confirm the business, its licence, address, contacts and services before publishing.",
+     "am": ""
+    },
+    "address": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "services": [],
+    "lat": null,
+    "lng": null,
+    "status": "draft",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "guide": [
+   {
+    "id": "SHr-ScnrrkvF",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "getting-here",
+    "icon": "plane",
+    "title": {
+     "en": "How to Get to Arba Minch",
+     "am": "ወደ አርባ ምንጭ እንዴት መድረስ ይቻላል"
+    },
+    "summary": {
+     "en": "By air or by road from Addis Ababa.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "By air: domestic flights connect Addis Ababa with Arba Minch Airport — check current schedules with the airline.",
+      "By road: roughly 500 km from Addis Ababa; allow a full day by car or long-distance bus.",
+      "Many visitors combine Arba Minch with a wider southern Ethiopia route."
+     ],
+     "am": []
+    },
+    "order": 1,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "3qlGI9tJocXW",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "transport",
+    "icon": "bus",
+    "title": {
+     "en": "Getting Around",
+     "am": "በከተማ ውስጥ መንቀሳቀስ"
+    },
+    "summary": {
+     "en": "Bajaj, taxis and 4×4 hire.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Bajaj (three-wheel taxis) are the easiest way around town — agree the fare before you go.",
+      "Hire a 4×4 with driver for Nech Sar National Park and the highlands.",
+      "Boats on Lake Chamo should be booked through licensed operators."
+     ],
+     "am": []
+    },
+    "order": 2,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "feWEYI6RaC_r",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "best-time",
+    "icon": "sun",
+    "title": {
+     "en": "Best Time to Visit",
+     "am": "ለመጎብኘት ተስማሚ ጊዜ"
+    },
+    "summary": {
+     "en": "Arba Minch is pleasant all year; the drier months are easiest for travel.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Drier months — roughly December to February — are best for game drives and road travel.",
+      "Rainy periods usually fall around March–May and again later in the year; park tracks may close.",
+      "The highlands (Dorze) are much cooler than the lakeshore year-round."
+     ],
+     "am": []
+    },
+    "order": 3,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "cIU2cFgLsjA-",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "accommodation",
+    "icon": "bed",
+    "title": {
+     "en": "Where to Stay",
+     "am": "የት ማረፍ ይቻላል"
+    },
+    "summary": {
+     "en": "From ridge-top lodges to central city hotels.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Ridge-top lodges offer views over both lakes.",
+      "City-centre hotels are close to restaurants and transport.",
+      "Book ahead around major festivals such as Meskel and Timket.",
+      "See the verified directory for listings approved by the office."
+     ],
+     "am": []
+    },
+    "order": 4,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "WeMNh4QF7eMr",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "food",
+    "icon": "food",
+    "title": {
+     "en": "Local Food to Try",
+     "am": "ሊቀምሷቸው የሚገቡ ምግቦች"
+    },
+    "summary": {
+     "en": "Lake fish, highland kocho and great coffee.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Fresh fish from Lake Chamo and Lake Abaya — fried, grilled or in soup.",
+      "Kocho bread from enset, a highland staple.",
+      "Injera with spicy wot and shiro.",
+      "Traditional coffee ceremony."
+     ],
+     "am": []
+    },
+    "order": 5,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "kzNqzaAsSLjS",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "safety",
+    "icon": "shield",
+    "title": {
+     "en": "Travel Safety Tips",
+     "am": "የጉዞ ደኅንነት ምክሮች"
+    },
+    "summary": {
+     "en": "Simple precautions for a smooth trip.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Never swim in the lakes — crocodiles and hippos are present.",
+      "Use official park scouts and licensed guides.",
+      "Carry water, sun protection and insect repellent; seek medical advice about malaria prevention.",
+      "Keep copies of your passport and travel insurance."
+     ],
+     "am": []
+    },
+    "order": 6,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "q4k0V0DMtYv6",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "etiquette",
+    "icon": "hands",
+    "title": {
+     "en": "Tourist Etiquette",
+     "am": "የጎብኚዎች ሥነ ምግባር"
+    },
+    "summary": {
+     "en": "Respect builds the warmest welcome.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Always ask before photographing people, homes or ceremonies.",
+      "Dress modestly, especially at churches and in villages.",
+      "Remove shoes when entering a home if your hosts do.",
+      "Buy crafts directly from makers and community cooperatives."
+     ],
+     "am": []
+    },
+    "order": 7,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "bGCfB7PYa_3W",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "slug": "visitor-info",
+    "icon": "info",
+    "title": {
+     "en": "Visitor Information",
+     "am": "የጎብኚዎች መረጃ"
+    },
+    "summary": {
+     "en": "Practical essentials.",
+     "am": ""
+    },
+    "points": {
+     "en": [
+      "Currency: Ethiopian birr (ETB). Cash is widely used; ATMs are available in town.",
+      "Languages: Amharic, Gamo and other local languages; English is spoken in hotels and by guides.",
+      "Ethiopia uses its own calendar and clock — confirm times in local and international format.",
+      "The Tourism Office can help with guides, permits and information."
+     ],
+     "am": []
+    },
+    "order": 8,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "itineraries": [
+   {
+    "id": "midQclA3yG3T",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "title": {
+     "en": "One-Day Arba Minch Experience",
+     "am": "የአንድ ቀን የአርባ ምንጭ ተሞክሮ"
+    },
+    "days": 1,
+    "kind": "suggested",
+    "summary": {
+     "en": "Lakes, crocodiles and a sunset you will not forget.",
+     "am": ""
+    },
+    "plan": {
+     "en": [
+      "Morning: boat trip on Lake Chamo to the Crocodile Market.",
+      "Midday: lunch with fresh lake fish in town.",
+      "Afternoon: walk in the Forty Springs forest.",
+      "Evening: sunset over both lakes from a ridge-top viewpoint."
+     ],
+     "am": []
+    },
+    "order": 1,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "gxLRdoNo7yCG",
+    "createdAt": "2026-12-04T21:00:47.732Z",
+    "updatedAt": "2026-12-04T21:00:47.732Z",
+    "title": {
+     "en": "Two-Day Nature & Culture",
+     "am": "የሁለት ቀን ተፈጥሮና ባህል"
+    },
+    "days": 2,
+    "kind": "suggested",
+    "summary": {
+     "en": "Wildlife on day one, highland culture on day two.",
+     "am": ""
+    },
+    "plan": {
+     "en": [
+      "Day 1: early game drive in Nech Sar National Park and the Bridge of God.",
+      "Afternoon boat trip on Lake Chamo.",
+      "Sunset at an Arba Minch viewpoint.",
+      "Day 2: excursion to Dorze village in the Gamo highlands.",
+      "Weaving demonstration, kocho tasting and coffee ceremony.",
+      "Return to Arba Minch for dinner."
+     ],
+     "am": []
+    },
+    "order": 2,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "4c0rDurZTQkV",
+    "createdAt": "2026-12-04T21:00:47.733Z",
+    "updatedAt": "2026-12-04T21:00:47.733Z",
+    "title": {
+     "en": "Three-Day Complete Experience",
+     "am": "የሦስት ቀን ሙሉ ተሞክሮ"
+    },
+    "days": 3,
+    "kind": "suggested",
+    "summary": {
+     "en": "The full picture — wildlife, lakes, forests and the highlands.",
+     "am": ""
+    },
+    "plan": {
+     "en": [
+      "Day 1: arrive, Forty Springs forest walk, sunset viewpoint.",
+      "Day 2: full day in Nech Sar National Park with a Lake Chamo boat trip.",
+      "Day 3: morning in Dorze, afternoon on the shores of Lake Abaya for sunset photography."
+     ],
+     "am": []
+    },
+    "order": 3,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "gallery": [
+   {
+    "id": "O8bNBC5jJAXl",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Lake Chamo from above Arba Minch",
+     "am": ""
+    },
+    "category": "Lakes & landscapes",
+    "shape": "wide",
+    "mediaType": "photo",
+    "image": "/uploads/wm-chamo-panorama.jpg",
+    "credit": "Photo: Bernard Gagnon · CC BY-SA 3.0 · Wikimedia Commons",
+    "order": 1,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "seMNW5TY6_96",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Lake Abaya seen from Arba Minch",
+     "am": ""
+    },
+    "category": "Lakes & landscapes",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-hero-abaya.jpg",
+    "credit": "Photo: NathanAlem · CC0 · Wikimedia Commons",
+    "order": 2,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "tfDeTbCR5bMy",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Grant's gazelle in Nech Sar National Park",
+     "am": ""
+    },
+    "category": "Wildlife",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-nechsar-1.jpg",
+    "credit": "Photo: Peter Wilton · CC BY 2.0 · Wikimedia Commons",
+    "order": 3,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "9Dm9THIl3ChO",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Zebras on the Nech Sar plains",
+     "am": ""
+    },
+    "category": "Wildlife",
+    "shape": "wide",
+    "mediaType": "photo",
+    "image": "/uploads/wm-nechsar-3.jpg",
+    "credit": "Photo: Petr Meissner from Czech Republic · CC BY 2.0 · Wikimedia Commons",
+    "order": 4,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "U06h9EfeyPWC",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Hippopotamus in Lake Chamo",
+     "am": ""
+    },
+    "category": "Wildlife",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-chamo-hippo-2.jpg",
+    "credit": "Photo: Unknown · CC BY-SA 4.0 · Wikimedia Commons",
+    "order": 5,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "pLEAVQay7zvu",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Pelicans on Lake Chamo",
+     "am": ""
+    },
+    "category": "Wildlife",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-chamo-pelicans.jpg",
+    "credit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+    "order": 6,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "3V2isEaXw6kI",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Dorze highland landscape",
+     "am": ""
+    },
+    "category": "Mountains",
+    "shape": "wide",
+    "mediaType": "photo",
+    "image": "/uploads/wm-dorze-land-1.jpg",
+    "credit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+    "order": 7,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "nJAef2mz20Kn",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "A traditional Dorze house",
+     "am": ""
+    },
+    "category": "Traditional houses",
+    "shape": "tall",
+    "mediaType": "photo",
+    "image": "/uploads/wm-dorze-house.jpg",
+    "credit": "Photo: Dagim Leykun · CC BY-SA 4.0 · Wikimedia Commons",
+    "order": 8,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "uFYdeG4Egm2u",
+    "createdAt": "2026-12-04T21:00:47.767Z",
+    "updatedAt": "2026-12-04T21:00:47.767Z",
+    "caption": {
+     "en": "Bamboo-woven Dorze hut",
+     "am": ""
+    },
+    "category": "Traditional houses",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-dorze-hut-4.jpg",
+    "credit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+    "order": 9,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "g5o6M_rbBPeF",
+    "createdAt": "2026-12-04T21:00:47.768Z",
+    "updatedAt": "2026-12-04T21:00:47.768Z",
+    "caption": {
+     "en": "Spinning cotton by hand in Dorze",
+     "am": ""
+    },
+    "category": "Community life",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-dorze-spinning.jpg",
+    "credit": "Photo: Jens Klinzing · CC BY 3.0 · Wikimedia Commons",
+    "order": 10,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   },
+   {
+    "id": "hVL1VTDrjlYI",
+    "createdAt": "2026-12-04T21:00:47.768Z",
+    "updatedAt": "2026-12-04T21:00:47.768Z",
+    "caption": {
+     "en": "On the shore of Lake Abaya",
+     "am": ""
+    },
+    "category": "Lakes & landscapes",
+    "shape": "square",
+    "mediaType": "photo",
+    "image": "/uploads/wm-abaya-shore.jpg",
+    "credit": "Photo: Appleslerp · CC BY-SA 4.0 · Wikimedia Commons",
+    "order": 11,
+    "status": "published",
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ],
+  "announcements": [
+   {
+    "id": "9eVL6wxXck-9",
+    "createdAt": "2026-12-04T21:00:47.733Z",
+    "updatedAt": "2026-12-04T21:00:47.733Z",
+    "title": {
+     "en": "Launch of the official Arba Minch tourism platform",
+     "am": "የአርባ ምንጭ ይፋዊ የቱሪዝም መድረክ ተጀመረ"
+    },
+    "date": "2026-12-04",
+    "reference": "",
+    "status": "draft",
+    "body": {
+     "en": "Draft announcement — the office can edit and publish this notice when the platform goes live.",
+     "am": ""
+    },
+    "createdBy": "seed",
+    "updatedBy": "seed"
+   }
+  ]
+ },
+ "singletons": {
+  "homepage": {
+   "eyebrow": {
+    "en": "Discover Southern Ethiopia",
+    "am": "ደቡብ ኢትዮጵያን ያግኙ"
+   },
+   "headline": {
+    "en": "Where Nature, Culture & Adventure Meet",
+    "am": "ተፈጥሮ፣ ባህልና ጀብዱ የሚገናኙበት"
+   },
+   "lead": {
+    "en": "Discover the breathtaking beauty of Arba Minch — a destination of magnificent lakes, wildlife, ancient traditions, and unforgettable experiences.",
+    "am": "የአርባ ምንጭን አስደናቂ ውበት ያግኙ — ድንቅ ሐይቆች፣ የዱር እንስሳት፣ ጥንታዊ ባህሎችና የማይረሱ ተሞክሮዎች መዳረሻ።"
+   },
+   "ctaPrimary": {
+    "en": "Explore Destinations",
+    "am": "መዳረሻዎችን ያስሱ"
+   },
+   "ctaSecondary": {
+    "en": "Discover Our Culture",
+    "am": "ባህላችንን ያግኙ"
+   },
+   "heroImage": "/uploads/wm-dorze-hut-5.jpg",
+   "heroCredit": "Photo: Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · Wikimedia Commons",
+   "introTitle": {
+    "en": "Forty springs. Two lakes. One unforgettable place.",
+    "am": "አርባ ምንጮች። ሁለት ሐይቆች። አንድ የማይረሳ ቦታ።"
+   },
+   "introText": {
+    "en": "Set on green ridges above the Great Rift Valley, Arba Minch looks out over Lake Abaya and Lake Chamo, the savannah of Nech Sar and the Gamo highlands beyond. Come for the wildlife and the water — stay for the warmth of the people.",
+    "am": ""
+   },
+   "updatedAt": "2026-12-04T21:00:47.768Z"
+  },
+  "office": {
+   "officeName": {
+    "en": "Arba Minch City Culture and Tourism Office",
+    "am": "የአርባ ምንጭ ከተማ ባህልና ቱሪዝም ጽሕፈት ቤት"
+   },
+   "about": {
+    "en": "The Arba Minch City Culture and Tourism Office works to develop, promote and protect the cultural and natural heritage of Arba Minch, and to support a tourism sector that benefits local communities. [Draft wording — replace with the office's approved description.]",
+    "am": ""
+   },
+   "vision": {
+    "en": "[Draft] To see Arba Minch recognised as one of Africa's leading destinations for nature, culture and community-based tourism.",
+    "am": ""
+   },
+   "mission": {
+    "en": "[Draft] To promote Arba Minch locally and internationally, preserve and celebrate its cultural heritage, support quality tourism services and ensure that tourism benefits the people of the city and its surroundings.",
+    "am": ""
+   },
+   "objectives": {
+    "en": [
+     "Increase domestic and international visitor numbers",
+     "Improve the quality and standards of tourism services",
+     "Develop new community-based tourism products",
+     "Strengthen partnerships with the private sector and Nech Sar National Park"
+    ],
+    "am": []
+   },
+   "preservation": {
+    "en": [
+     "Documentation of Gamo and Dorze cultural heritage",
+     "Support for traditional weavers and craftspeople",
+     "Promotion of traditional music, dance and festivals",
+     "Protection of cultural and natural heritage sites"
+    ],
+    "am": []
+   },
+   "promotion": {
+    "en": [
+     "Digital and social-media promotion",
+     "Participation in national and international tourism exhibitions",
+     "Familiarisation trips for media and tour operators",
+     "Visitor information services"
+    ],
+    "am": []
+   },
+   "address": {
+    "en": "Arba Minch, Gamo Zone, South Ethiopia Regional State, Ethiopia — exact office address to be confirmed",
+    "am": ""
+   },
+   "phone": "+251 — to be confirmed",
+   "email": "to be confirmed",
+   "hours": {
+    "en": "Monday–Friday — hours to be confirmed",
+    "am": ""
+   },
+   "lat": null,
+   "lng": null,
+   "facebook": "",
+   "telegram": "",
+   "instagram": "",
+   "youtube": "",
+   "x": "",
+   "emergency": {
+    "en": [
+     "Police: 991",
+     "Ambulance: 907",
+     "Fire: 939",
+     "Local hospital and police numbers: to be confirmed by the office"
+    ],
+    "am": []
+   },
+   "contactVerified": false,
+   "aboutApproved": false,
+   "updatedAt": "2026-12-04T21:00:47.734Z"
+  }
+ },
+ "users": [],
+ "sessions": [],
+ "audit": [],
+ "inquiries": []
+}

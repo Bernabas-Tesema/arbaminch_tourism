@@ -3,3 +3,6 @@ data/
 public/uploads/*
 !public/uploads/.gitkeep
 !public/uploads/wm-*.jpg
+__pycache__/
+*.py[cod]
+.venv/
